@@ -1,13 +1,13 @@
 Package: paping-go
-Version: 0.1.4
+Version: 0.1.5
 Architecture: arm64
 Maintainer: basecubedev <contact@basecubedev.de>
-Installed-Size: 6165
-Filename: pool/main/p/paping-go/paping-go_0.1.4_arm64.deb
-Size: 3295878
-MD5sum: a7734149d67b769ad04947e7af672eda
-SHA1: 1e54447ed3b5b6ddc7439e1c53ac3a37b75af8bb
-SHA256: a2d850cbf60e1e6aa88de7cfcbbcddc6b0e5cc662e2e4c33fad79cfd89bb8f61
+Installed-Size: 4244
+Filename: pool/main/p/paping-go/paping-go_0.1.5_arm64.deb
+Size: 1697492
+MD5sum: 5aabddf74194dd9a7f53fdcbc96ee781
+SHA1: a817ab418d4b84d047b61ea7075306d89b89cbbf
+SHA256: fc431ed3f529f5a90ce02ae7cafebb0f52c3bc5620f779ed01f44b8969976292
 Section: utils
 Priority: optional
 Homepage: https://github.com/basecubedev/paping-go
